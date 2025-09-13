@@ -1,0 +1,16 @@
+.git
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+node_modules/
+tmp*/
+TEMP_*.txt
+tmpl_lines.txt
+app_before_patch.txt
+QWEN.md
+HTML_extraer/
+ficheros_soporte/google_credentials.json
+*.log
